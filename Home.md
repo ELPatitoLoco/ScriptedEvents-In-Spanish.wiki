@@ -1,23 +1,23 @@
-# WIKI IS WORK IN PROGRESS. SOME INFORMATION MAY BE MISSING OR OUTDATED. PLEASE ALSO REFER TO THE `SHELP` CONSOLE COMMAND, OR ASK FOR HELP ON OUR DISCORD SERVER. THANKS FOR YOUR UNDERSTANDING.
-Discord Server link: [https://discord.gg/3j54zBnbbD](https://discord.gg/3j54zBnbbD)
+# WIKI AUN NO ESTA ACABADA Y SEGUIMOS TRABAJANDO EN ELLA. ES POSIBLE QUE FALTE INFORMACIÓN O QUE ESTÉ DESACTUALIZADA. CONSULTA TAMBIÉN EL COMANDO `SHELP` EN LA CONSOLA O SOLICITA AYUDA EN NUESTRO SERVIDOR DISCORD. GRACIAS POR SU COMPRENSIÓN.
+Discord: [https://discord.gg/3j54zBnbbD](https://discord.gg/3j54zBnbbD)
 
 
 # ScriptedEvents Wiki
-Welcome to the ScriptedEvents wiki! This wiki covers every action and every feature of ScriptedEvents, and how they can be used to make automated and semi-automated events for your server.
+¡Bienvenido al wiki de ScriptedEvents! Esta wiki cubre cada "accion" y cada característica de ScriptedEvents, y cómo pueden ser usadas para hacer eventos automatizados y semi-automatizados para tu servidor.
 
-ScriptedEvents has two main uses:
-* Automation - Enables your server to have unique, per-round events, such as custom blackouts, custom automatic warhead, etc. You can make what you can think of!
-* Semi-automated events - Enables your server to have unique admin events, such as a "hide and seek" game where you can define the rules!
+ScriptedEvents tiene dos usos principales:
+* Automatización - Permite que tu servidor tenga eventos únicos por ronda, como apagones personalizados, warheads automáticas personalizadas, etc. ¡Puedes hacer lo que se te ocurra!
+* Eventos semiautomatizados - Permite que tu servidor tenga eventos de administración únicos, como un evento de "escondite" donde puedes definir las reglas!
 
-## Informational Pages
+## Informacion Util
 * **[Information & Syntax](https://github.com/Thundermaker300/ScriptedEvents/wiki/Information-&-Syntax)**
 * [Conditions](https://github.com/Thundermaker300/ScriptedEvents/wiki/Conditions)
 * [Flags](https://github.com/Thundermaker300/ScriptedEvents/wiki/Flags)
 * [Variables](https://github.com/Thundermaker300/ScriptedEvents/wiki/Variables)
 * [Custom Commands](https://github.com/Thundermaker300/ScriptedEvents/wiki/Custom-Commands)
-* __[ADVANCED]__ [Saving Variables](https://github.com/Thundermaker300/ScriptedEvents/wiki/Saving-Variables)
+* __[AVANZADO]__ [Saving Variables](https://github.com/Thundermaker300/ScriptedEvents/wiki/Saving-Variables)
 
-## Event Actions
+## Argumentos para Eventos
 * [BROADCAST](https://github.com/Thundermaker300/ScriptedEvents/wiki/BROADCAST)
 * [BROADCASTPLAYER](https://github.com/Thundermaker300/ScriptedEvents/wiki/BROADCASTPLAYER)
 * [HINT](https://github.com/Thundermaker300/ScriptedEvents/wiki/HINT)
@@ -52,7 +52,7 @@ ScriptedEvents has two main uses:
 * [WARHEAD](https://github.com/Thundermaker300/ScriptedEvents/wiki/WARHEAD)
 * [RESKIN](https://github.com/Thundermaker300/ScriptedEvents/wiki/Reskin)
 
-## Logic Actions
+## Acciones Logicas
 * [IF](https://github.com/Thundermaker300/ScriptedEvents/wiki/IF)
 * [STOP](https://github.com/Thundermaker300/ScriptedEvents/wiki/STOP)
 * [STOPIF](https://github.com/Thundermaker300/ScriptedEvents/wiki/STOPIF)
@@ -66,22 +66,22 @@ ScriptedEvents has two main uses:
 * [DELINFECTRULE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELINFECTRULE)
 * [SPAWNRULE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SPAWNRULE)
 
-## Variable Actions
+## Variables
 * [DELVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELVARIABLE)
 * [DELPLAYERVARIABLE](https://github.com/Thundermaker300/ScriptedEvents/wiki/DELPLAYERVARIABLE)
 * [SAVE](https://github.com/Thundermaker300/ScriptedEvents/wiki/SAVE)
 * [PLAYERVAR](https://github.com/Thundermaker300/ScriptedEvents/wiki/PLAYERVAR)
 
-## Yield Actions
+## Acciones de tiempo
 * [WAITMIL](https://github.com/Thundermaker300/ScriptedEvents/wiki/WAITMIL)
 * [WAITSEC](https://github.com/Thundermaker300/ScriptedEvents/wiki/WAITSEC)
 * [WAITUNTIL](https://github.com/Thundermaker300/ScriptedEvents/wiki/WAITUNTIL)
 
-## Miscellaneous Actions
+## Acciones Varias
 * [HELP](https://github.com/Thundermaker300/ScriptedEvents/wiki/HELP)
 * [LOG](https://github.com/Thundermaker300/ScriptedEvents/wiki/LOG)
 
-## Internal Actions
+## Acciones Internas
 * [NULL](https://github.com/Thundermaker300/ScriptedEvents/wiki/NULL)
 
 
