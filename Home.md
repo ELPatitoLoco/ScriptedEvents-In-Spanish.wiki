@@ -10,7 +10,7 @@ ScriptedEvents tiene dos usos principales:
 * Eventos semiautomatizados - Permite que tu servidor tenga eventos de administración únicos, como un evento de "escondite" donde puedes definir las reglas!
 
 ## Informacion Util
-* **[Information & Syntax](https://github.com/Thundermaker300/ScriptedEvents/wiki/Information-&-Syntax)**
+* **[Information & Syntax](https://github.com/ELPatitoLoco/ScriptedEvents-In-Spanish/wiki/Informacion-y-sintaxis)**
 * [Conditions](https://github.com/Thundermaker300/ScriptedEvents/wiki/Conditions)
 * [Flags](https://github.com/Thundermaker300/ScriptedEvents/wiki/Flags)
 * [Variables](https://github.com/Thundermaker300/ScriptedEvents/wiki/Variables)
